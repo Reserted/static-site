@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>deserter — graphic designer &amp; writer</title>
+  <meta name="description" content="Portfolio of deserter — posters, editorial design, infographics, essays, and zines." />
+
+  <!-- Open Graph / social preview -->
+  <meta property="og:title" content="deserter — graphic designer &amp; writer" />
+  <meta property="og:description" content="Posters, editorial design, essays, and zines." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="images/474595398_1577397846251879_3960138462551924965_n.jpg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✶</text></svg>" />
+</head>
+<body>
+  <!-- ===== Nav ===== -->
+  <header class="nav" id="top">
+    <a class="nav__brand" href="#top">deserter</a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#writing">Writing</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===== Hero ===== -->
+    <section class="hero" aria-label="Introduction">
+      <p class="hero__eyebrow reveal">Graphic design &middot; Writing &middot; Zines</p>
+      <h1 class="hero__title reveal">
+        I turn feelings into<br />
+        <em>posters</em>, essays &amp; <em>zines</em>.
+      </h1>
+      <p class="hero__lede reveal">
+        I&rsquo;m <strong>deserter</strong> — a graphic designer and writer.
+        I make typographic posters about the things that are hard to say out
+        loud, and fold smaller stories into zines you can hold.
+      </p>
+      <div class="hero__actions reveal">
+        <a class="btn btn--solid" href="#work">See my work</a>
+        <a class="btn btn--ghost" href="#contact">Get in touch</a>
+      </div>
+    </section>
+
+    <!-- ===== Work / Gallery ===== -->
+    <section class="section" id="work">
+      <div class="section__head">
+        <span class="section__index">01</span>
+        <h2 class="section__title">Selected work</h2>
+        <a class="section__more" href="https://reserted.itch.io/" target="_blank" rel="noopener">
+          Zines on itch.io →
+        </a>
+      </div>
+
+      <!-- Masonry gallery. To add a piece: copy a <figure class="work"> block,
+           point the img src at your file in images/, and edit the caption. -->
+      <div class="gallery">
+        <figure class="work reveal">
+          <button class="work__media" data-full="images/474595398_1577397846251879_3960138462551924965_n.jpg" data-caption="点 / What’s the Point — editorial poster">
+            <img src="images/474595398_1577397846251879_3960138462551924965_n.jpg"
+                 alt="点 / What’s the Point — dark existential typographic poster" loading="lazy" />
+          </button>
+          <figcaption class="work__cap">
+            <span class="work__title">点 / What&rsquo;s the Point</span>
+            <span class="work__desc">An editorial poster on existence and the self-created struggle.</span>
+            <span class="work__tag">Poster</span>
+          </figcaption>
+        </figure>
+
+        <figure class="work reveal">
+          <button class="work__media" data-full="images/474738116_1578123386179325_903780763362886684_n.jpg" data-caption="It Ain’t Over Till the Voices Stop Ringing — typographic poster">
+            <img src="images/474738116_1578123386179325_903780763362886684_n.jpg"
+                 alt="It Ain’t Over Till the Voices Stop Ringing — rust-toned typographic poster" loading="lazy" />
+          </button>
+          <figcaption class="work__cap">
+            <span class="work__title">It Ain&rsquo;t Over Till the Voices Stop Ringing</span>
+            <span class="work__desc">A typographic poster on overthinking, set in rust and heat.</span>
+            <span class="work__tag">Typography</span>
+          </figcaption>
+        </figure>
+
+        <figure class="work reveal">
+          <button class="work__media" data-full="images/Group2_MachineLearnig.png" data-caption="From Chemistry to Quality — data infographic">
+            <img src="images/Group2_MachineLearnig.png"
+                 alt="From Chemistry to Quality — infographic about predicting wine quality with machine learning" loading="lazy" />
+          </button>
+          <figcaption class="work__cap">
+            <span class="work__title">From Chemistry to Quality</span>
+            <span class="work__desc">An infographic asking whether data can taste — predicting wine quality with machine learning. <em>Group project.</em></span>
+            <span class="work__tag">Infographic</span>
+          </figcaption>
+        </figure>
+
+        <figure class="work reveal">
+          <button class="work__media" data-full="images/Tite.png" data-caption="Editorial cover composition">
+            <img src="images/Tite.png"
+                 alt="Clean editorial photo composition with stethoscope and reflex hammer" loading="lazy" />
+          </button>
+          <figcaption class="work__cap">
+            <span class="work__title">Untitled — editorial cover</span>
+            <span class="work__desc">A clean, clinical cover composition. <em>(Rename me in index.html.)</em></span>
+            <span class="work__tag">Editorial</span>
+          </figcaption>
+        </figure>
+
+        <!-- Zine: lives on itch.io, links out -->
+        <figure class="work work--text reveal">
+          <a class="work__media work__media--text" href="https://reserted.itch.io/" target="_blank" rel="noopener">
+            <span>misamo<br />fanzine</span>
+          </a>
+          <figcaption class="work__cap">
+            <span class="work__title">misamo fanzine</span>
+            <span class="work__desc">An 8-page cute fanzine — download it and fold it yourself.</span>
+            <span class="work__tag">Zine ↗</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===== About ===== -->
+    <section class="section" id="about">
+      <div class="section__head">
+        <span class="section__index">02</span>
+        <h2 class="section__title">About</h2>
+      </div>
+      <div class="about">
+        <div class="about__portrait reveal">
+          <!-- Optional: drop a photo named portrait.jpg into images/ -->
+          <img src="images/portrait.jpg" alt="Portrait of deserter" loading="lazy"
+               onerror="this.closest('.about__portrait').classList.add('is-empty')" />
+          <span class="about__portrait-fallback" aria-hidden="true">✶</span>
+        </div>
+        <div class="about__body reveal">
+          <p>
+            I&rsquo;m a graphic designer and writer drawn to the quiet,
+            in-between feelings — the kind that don&rsquo;t resolve neatly. My
+            posters put those feelings on the wall; my essays sit somewhere
+            between criticism and confession.
+          </p>
+          <p>
+            I work across typography, editorial layout, and infographics, and
+            I make zines on the side — small, self-contained objects you can
+            print, fold, and keep. Every image on this site is my own.
+          </p>
+          <ul class="about__tags" aria-label="What I do">
+            <li>Typography</li>
+            <li>Editorial</li>
+            <li>Infographics</li>
+            <li>Zines</li>
+            <li>Essays</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Writing ===== -->
+    <section class="section" id="writing">
+      <div class="section__head">
+        <span class="section__index">03</span>
+        <h2 class="section__title">Writing</h2>
+        <a class="section__more" href="https://medium.com/@uglebeingstupid08" target="_blank" rel="noopener">
+          All essays on Medium →
+        </a>
+      </div>
+
+      <ul class="writing">
+        <li class="writing__item reveal">
+          <a href="https://medium.com/@uglebeingstupid08" target="_blank" rel="noopener">
+            <span class="writing__year">2023</span>
+            <span class="writing__text">
+              <span class="writing__title">&ldquo;I have no messages, and I must cry&rdquo;</span>
+              <span class="writing__desc">On cyclical loneliness, with a nod to Harlan Ellison.</span>
+            </span>
+            <span class="writing__arrow" aria-hidden="true">→</span>
+          </a>
+        </li>
+        <li class="writing__item reveal">
+          <a href="https://medium.com/@uglebeingstupid08" target="_blank" rel="noopener">
+            <span class="writing__year">2022</span>
+            <span class="writing__text">
+              <span class="writing__title">My 2022 retrospective</span>
+              <span class="writing__desc">A year in review — the parts I could bear to make public.</span>
+            </span>
+            <span class="writing__arrow" aria-hidden="true">→</span>
+          </a>
+        </li>
+        <li class="writing__item reveal">
+          <a href="https://medium.com/@uglebeingstupid08" target="_blank" rel="noopener">
+            <span class="writing__year">2022</span>
+            <span class="writing__text">
+              <span class="writing__title">Kuzuha&rsquo;s『Sweet Bite』: A Vtuber fan essential</span>
+              <span class="writing__desc">A review of the virtual creator&rsquo;s debut album.</span>
+            </span>
+            <span class="writing__arrow" aria-hidden="true">→</span>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section class="section section--contact" id="contact">
+      <div class="contact">
+        <p class="contact__eyebrow reveal">Say hello</p>
+        <h2 class="contact__title reveal">
+          Let&rsquo;s make something,<br />or just talk about it.
+        </h2>
+        <a class="contact__email reveal" href="mailto:sevare.eleijahmar@gmail.com">
+          sevare.eleijahmar@gmail.com
+        </a>
+        <ul class="contact__links reveal">
+          <li><a href="https://medium.com/@uglebeingstupid08" target="_blank" rel="noopener">Medium</a></li>
+          <li><a href="https://reserted.itch.io/" target="_blank" rel="noopener">itch.io</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>© <span id="year"></span> deserter</span>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+
+  <!-- ===== Lightbox ===== -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Image viewer">
+    <button class="lightbox__close" id="lightboxClose" aria-label="Close">×</button>
+    <figure class="lightbox__inner">
+      <img id="lightboxImg" src="" alt="" />
+      <figcaption id="lightboxCap" class="lightbox__cap"></figcaption>
+    </figure>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
